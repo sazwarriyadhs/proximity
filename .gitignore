@@ -42,3 +42,8 @@ Thumbs.db
 .refact/buddy/runtime_queue.jsonl
 .refact/buddy/state.json
 .refact/buddy/memory_ops.jsonl
+
+# Refact Buddy runtime state
+.refact/buddy/runtime_queue.jsonl
+.refact/buddy/state.json
+.refact/buddy/memory_ops.jsonl
