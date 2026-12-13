@@ -1,0 +1,331 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --green: #174d2a;
+  --lime: #9bd64a;
+  --background: #f4f7f1;
+  --text: #17251a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button, input {
+  font: inherit;
+}
+
+.portal-shell {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 22px 20px 28px;
+  background: #fff;
+}
+
+.portal-header {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 20px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: #F2F6ED;
+}
+
+.brand-mark {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  border-radius: 13px;
+  background: var(--green);
+  color: white;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.brand-name {
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 1.2px;
+}
+
+.brand-caption {
+  margin-top: 4px;
+  color: #819080;
+  font-size: 9px;
+  letter-spacing: 1.3px;
+}
+
+.online-indicator {
+  margin-left: auto;
+  padding: 7px 13px;
+  border-radius: 30px;
+  background: #edf7e5;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.merchant-card {
+  padding: 24px;
+  border-radius: 20px;
+  background: #f2f6ed;
+}
+
+.merchant-label {
+  color: #71846e;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.merchant-card h1 {
+  margin: 10px 0 5px;
+  color: var(--green);
+  font-size: 29px;
+  letter-spacing: -1px;
+}
+
+.merchant-location {
+  margin: 0;
+  color: #687668;
+  font-size: 13px;
+}
+
+.wifi-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 19px;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #69b92e;
+}
+
+.promotion-card {
+  overflow: hidden;
+  margin-top: 20px;
+  border-radius: 20px;
+  background: var(--green);
+  color: white;
+}
+
+.promo-topline {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 19px;
+  border-bottom: 1px solid #ffffff24;
+  color: #d6edc0;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.promo-tag {
+  padding: 5px 9px;
+  border-radius: 20px;
+  background: var(--lime);
+  color: #173c20;
+  letter-spacing: .5px;
+}
+
+.promo-content {
+  padding: 22px 22px 24px;
+}
+
+.promo-kicker {
+  margin: 0 0 10px;
+  color: var(--lime);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.promo-content h2 {
+  margin: 0;
+  font-size: clamp(36px, 10vw, 49px);
+  font-weight: 900;
+  line-height: .98;
+  letter-spacing: -2px;
+}
+
+.discount {
+  margin-top: 10px;
+  color: var(--lime);
+  font-size: 38px;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.promo-description {
+  max-width: 310px;
+  margin: 13px 0 0;
+  color: #e0ebdf;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.promo-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 15px 20px;
+  background: #103c20;
+  color: #d9e7d7;
+  font-size: 10px;
+}
+
+.promo-footer strong {
+  color: var(--lime);
+}
+
+.claim-section {
+  padding: 23px 2px 17px;
+}
+
+.claim-section h3 {
+  margin: 0;
+  color: var(--green);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.claim-section > p {
+  margin: 8px 0 17px;
+  color: #738071;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.claim-button, .internet-button {
+  width: 100%;
+  min-height: 49px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--lime);
+  color: #183b20;
+  font-size: 13px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.claim-button:disabled {
+  background: #e4e9e0;
+  color: #899386;
+  cursor: not-allowed;
+}
+
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 14px;
+  color: #778274;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.consent input {
+  margin-top: 2px;
+  accent-color: var(--green);
+}
+
+.coupon-result {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 17px;
+  border: 1px dashed #77a94e;
+  border-radius: 13px;
+  background: #f3f9ed;
+}
+
+.coupon-label {
+  color: #72876c;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.coupon-result strong {
+  color: var(--green);
+  font-size: 23px;
+  letter-spacing: 1px;
+}
+
+.coupon-result small {
+  color: #778274;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.internet-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: var(--green);
+  color: white;
+}
+
+.internet-button span {
+  color: var(--lime);
+  font-size: 20px;
+}
+
+.portal-footer {
+  padding-top: 24px;
+  text-align: center;
+}
+
+.portal-footer p {
+  margin: 0 0 5px;
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.portal-footer span {
+  color: #929b8e;
+  font-size: 9px;
+}
+
+@media (min-width: 600px) {
+  body {
+    padding: 25px 0;
+  }
+
+  .portal-shell {
+    min-height: auto;
+    border-radius: 24px;
+    box-shadow: 0 15px 60px #193b2012;
+  }
+}
+
+.brand-logo {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
